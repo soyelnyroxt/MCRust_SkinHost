@@ -1,0 +1,5 @@
+/target
+/.horizon
+/*.hmod
+/*.zip
+.DS_Store
