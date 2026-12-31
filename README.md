@@ -61,7 +61,7 @@ Sin embargo, en distribuciones de **Linux** minimalistas, la compilación de `na
 1. Abre **Horizon Atlas** y entra a la pestaña **Mods** de tu instancia.
 2. Haz clic en **Añadir un mod nativo desde GitHub** y pega el enlace de este repositorio:
    ```text
-   https://github.com
+   no implementado aun, sera en la 1.1 - por ahora solo descarga el .hmod y copialo manualmente en tu carpeta nativa de mods
    ```
    *(Alternativamente, puedes descargar el archivo `skin_host-1.0.0.hmod` desde la sección [Releases](https://github.com) e importarlo manualmente).*
 3. Cuando el lanzador solicite permiso para compilar código nativo, acepta la advertencia de confianza y pulsa **Jugar**.
@@ -116,7 +116,7 @@ On minimal **Linux** distributions, compiling `native-tls` (`openssl-sys`) requi
 1. Open **Horizon Atlas** and navigate to your instance's **Mods** tab.
 2. Click **Add a native mod from GitHub** and paste this repository URL:
    ```text
-   https://github.com
+   not yet, coming in 1.1, for now, download the .hmod file and copy manually to your native mods folder
    ```
    *(Alternatively, download `skin_host-1.0.0.hmod` from [Releases](https://github.com) and install it manually).*
 3. Grant native code build consent when prompted by the launcher and click **Play**.
