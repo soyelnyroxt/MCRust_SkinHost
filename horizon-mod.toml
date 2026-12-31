@@ -1,0 +1,21 @@
+id = "skin_host"
+name = "Skin Host"
+version = "1.0.0"
+description = "Selectable multiplayer skin resolver for Mojang, Ely.by, and TLauncher."
+authors = ["Nyroxt (soyelnyroxt)"]
+api = "0.2"
+side = "client"
+capabilities = ["registries"]
+
+[native]
+game = "26.4.1"
+horizon = "fbf1ec3bd1fa6b7749fb4e9c66f58f94a2e6c5b6"
+mixins = "4b21053b491513f3991272cca1898e39889de06c"
+
+[[native.mixin]]
+id = "remote_skins"
+target = "horizon_client::game::remote::skins::Game<'_>::update_remote_skins_body"
+kind = "HEAD"
+helper = "src/mixins/remote_skins.rs"
+bindings = [{ name = "game", ty = "&mut Game<'_>", value = "&mut *self" }]
+
