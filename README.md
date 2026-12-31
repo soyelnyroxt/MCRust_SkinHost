@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://githubusercontent.com" alt="Skin Host Icon" width="128" height="128" />
+  <img src="https://raw.githubusercontent.com/soyelnyroxt/MCRust_SkinHost/refs/heads/main/icon.png" alt="Skin Host Icon" width="128" height="128" />
   <h1>Skin Host (<code>skin_host</code>)</h1>
   <p>
     <strong>Native client mod for Horizon / offline forks (Minecraft 26.4.1) to dynamically switch between Mojang, Ely.by, and TLauncher skin providers in-game instead of relying on static local skins.</strong>
