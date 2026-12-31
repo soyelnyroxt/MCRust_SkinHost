@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/soyelnyroxt/MCRust_SkinHost/refs/heads/main/icon.png" alt="Skin Host Icon" width="128" height="128" />
+  <img src="https://githubusercontent.com" alt="Skin Host Icon" width="128" height="128" />
   <h1>Skin Host (<code>skin_host</code>)</h1>
   <p>
     <strong>Native client mod for Horizon / offline forks (Minecraft 26.4.1) to dynamically switch between Mojang, Ely.by, and TLauncher skin providers in-game instead of relying on static local skins.</strong>
@@ -67,6 +67,9 @@ Sin embargo, en distribuciones de **Linux** minimalistas, la compilación de `na
 3. Cuando el lanzador solicite permiso para compilar código nativo, acepta la advertencia de confianza y pulsa **Jugar**.
 4. Dentro del juego, ve a **Opciones → Mods → Skin Host → Configuración** y elige tu proveedor preferido (**Mojang**, **Ely.by** o **TLauncher**).
 
+### Planes a futuro
+Tenemos planeado añadir soporte para más proveedores como **SKlauncher** y una opción **Local** (para volver a jugar directamente con la skin local configurada en tu lanzador sin desinstalar el mod, por si en algún momento no te sientes cómodo con la carga remota).
+
 ---
 
 ## 🇺🇸 English
@@ -118,3 +121,6 @@ On minimal **Linux** distributions, compiling `native-tls` (`openssl-sys`) requi
    *(Alternatively, download `skin_host-1.0.0.hmod` from [Releases](https://github.com) and install it manually).*
 3. Grant native code build consent when prompted by the launcher and click **Play**.
 4. In-game, open **Options → Mods → Skin Host → Settings** and pick your preferred skin host (**Mojang**, **Ely.by**, or **TLauncher**).
+
+### Roadmap
+We plan to add support for additional providers such as **SKlauncher**, as well as a **Local** mode (letting you fall back to the launcher's built-in local skin anytime without removing the mod, in case you ever prefer not to use remote skin fetching).
